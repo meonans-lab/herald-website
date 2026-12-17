@@ -200,3 +200,6 @@ footer{border-top:3px double var(--rule);font-size:.88rem;padding-top:22px;paddi
   footer{font-size:.8rem}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+
+/* Match the 12 dp extra-large image corners of the Android paper theme. */
+main img { border-radius: 12px; }
