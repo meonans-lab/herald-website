@@ -160,4 +160,228 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/privacy.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/privacy.html"/>
   </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/what-is-rss.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/rss-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/what-is-rss.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/rss-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/find-rss-feeds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/news-without-algorithms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/organize-news-feed.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/articles/offline-rss-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/what-is-rss.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/rss-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/find-rss-feeds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/news-without-algorithms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/organize-news-feed.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/articles/offline-rss-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/what-is-rss.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/what-is-rss.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/what-is-rss.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/rss-on-android.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/rss-on-android.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/rss-on-android.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/find-rss-feeds.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/find-rss-feeds.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/find-rss-feeds.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/news-without-algorithms.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/news-without-algorithms.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/news-without-algorithms.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/organize-news-feed.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/organize-news-feed.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/organize-news-feed.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
+  </url>
 </urlset>
