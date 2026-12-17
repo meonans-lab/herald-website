@@ -1,0 +1,5 @@
+
+/* RSS editorial guides */
+.guides-hero{padding-bottom:26px}.guides-list{padding-bottom:60px}.guide-tiles{grid-template-columns:repeat(auto-fit,minmax(265px,1fr));margin-bottom:32px}.guide-tiles .tile h2 a{color:var(--text);text-decoration:none}.guide-tiles .tile h2 a:hover{text-decoration:underline}.guide-article{max-width:760px;overflow-wrap:anywhere}.guide-article .guide-back{margin:0 0 18px}.guide-article section h2{margin-bottom:12px}.guide-article section p{margin-top:0}.guide-cta{max-width:760px}.guide-cta h2{margin-top:0}.guide-cta p{margin-bottom:6px}.guide-related{border-top:1px solid var(--line);padding-top:18px}.guide-related li{margin-bottom:9px}@media(max-width:620px){.guides-list{padding-bottom:40px}.guide-tiles{grid-template-columns:1fr}.guide-article h1{font-size:clamp(2rem,7vw,3rem)}}
+
+.guide-tiles .tile h2{margin:0 0 12px}.guide-tiles .tile h2 a{display:inline-block}.guide-tiles .tile p{margin:0}.guides-list .guide-cta{margin-bottom:0}
