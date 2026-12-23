@@ -1,19 +1,23 @@
 # Herald official website
 
-A lightweight static website for the Herald news-reading application.
+Static multilingual website for Herald, an independent RSS and Atom reader for Android.
 
-## Publication
+- Live site: https://meonans-lab.github.io/herald-website/
+- Source: `meonans-lab/herald-website`; publishing branch `main`, root directory.
+- English (root), Russian (`ru/`), Ukrainian (`uk/`), Spanish (`es/`): home, About, Sources, Contact, Privacy Policy and guide library. The root contains the sitemap, shared styles, local images and scripts.
 
-1. Upload the files in this directory to the root of the `main` branch of `meonans-lab/herald-website`.
-2. In repository **Settings → Pages**, choose **Deploy from a branch**, branch **main**, folder **/(root)**, then save.
-3. Confirm the site is live at `https://meonans-lab.github.io/herald-website/`.
-4. Confirm direct contact URL: `https://meonans-lab.github.io/herald-website/contact.html` opens without login, shows `meonans@gmail.com`, and is reachable from the home page.
-5. Update Google Play's News & Magazines declaration with this exact contact URL **after** it becomes publicly accessible. Ensure the same URL is available in-app (requires app update if not already present).
+## Publication and review
 
-## Important publishing notes
+GitHub Pages was restored on 23 December 2026. Keep Settings → Pages configured to Deploy from a branch, `main`, `/(root)`. Check deployment status and live URLs after an approved merge; never publish or merge automatically.
 
-- The `privacy.html` page is explicitly a draft / information notice; it is **not** a full privacy policy. Do not use it for Google Play privacy policy until a verified policy reflecting the real app is published.
-- `sources.html` does not assert a verified source list; check the actual sources used in the released app before adding names.
-- The shield in the header is a typographic placeholder, not the final icon. Replace only after the new brand asset is ready.
-- No JavaScript, analytics, trackers, web fonts or cookies are used by this website. GitHub itself may have infrastructure logging subject to its own terms.
-- Content is currently in English only. Add an accurate Ukrainian translation in a subsequent change.
+1. Make changes in a separate branch and open a pull request for owner review.
+2. Check navigation, translated pages, canonical and alternate-language links, sitemap and local assets. Confirm language switching and the direct [contact](https://meonans-lab.github.io/herald-website/contact.html) and [privacy policy](https://meonans-lab.github.io/herald-website/privacy.html) URLs without signing in.
+3. Check public content against the actual released application. The owner separately approves merging, any policy update and changes in Google Play.
+
+## Privacy and content
+
+- The four privacy pages describe app data, network requests, manual exports, Android backup, communications and website hosting. They are published policies, not placeholder drafts. Version 106-B is a QA build, not a confirmed public release.
+- `language.js` stores the selected language locally in browser localStorage (`herald-language`); on the English home page it may redirect to the saved language. The website's policy also describes GitHub Pages hosting. Do not claim the site uses no JavaScript or no storage.
+- The Sources page describes user-selected RSS and Atom sources and attribution; do not imply that all publishers are installed or endorsed.
+- [106 privacy update proposal](PRIVACY_106_DRAFT.md) is a review document, not the published policy. Verify the final app behavior, translations and policy date before applying it to the four HTML pages. Do not merge a public policy change before the owner approves it.
+- Keep contact details consistent with the actual in-app links and the Google Play listing; verify the latter separately.
