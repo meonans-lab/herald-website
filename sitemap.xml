@@ -384,4 +384,260 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/articles/offline-rss-reading.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/articles/offline-rss-reading.html"/>
   </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/art-of-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/art-of-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/art-of-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/art-of-reading.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/art-of-reading.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/art-of-reading.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/rss-is-not-dead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/rss-is-not-dead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/rss-is-not-dead.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/rss-is-not-dead.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/rss-is-not-dead.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/why-herald.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/why-herald.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/why-herald.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/why-herald.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/why-herald.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/why-herald.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/algorithmic-news.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/algorithmic-news.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/algorithmic-news.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/algorithmic-news.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/algorithmic-news.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/news-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/news-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/news-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/news-diet.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/news-diet.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/news-diet.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/no-ai-no-noise.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/no-ai-no-noise.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/no-ai-no-noise.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/no-ai-no-noise.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/no-ai-no-noise.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/journal/offline-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/ru/journal/offline-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/uk/journal/offline-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+  </url>
+  <url>
+    <loc>https://meonans-lab.github.io/herald-website/es/journal/offline-travel.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="ru" href="https://meonans-lab.github.io/herald-website/ru/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://meonans-lab.github.io/herald-website/uk/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://meonans-lab.github.io/herald-website/es/journal/offline-travel.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://meonans-lab.github.io/herald-website/journal/offline-travel.html"/>
+  </url>
 </urlset>
